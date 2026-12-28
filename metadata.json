@@ -1,0 +1,6 @@
+{
+  "name": "ماسح الأمان",
+  "description": "تطبيق مسح الباركود ورموز QR والمستندات مع فلاتر كشف الكاميرات المخفية وأجهزة التجسس",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

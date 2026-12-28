@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">ماسح الأمان</string>
+    <string name="nav_qr">الماسح</string>
+    <string name="nav_docs">المستندات</string>
+    <string name="nav_detector">الكاشف</string>
+    <string name="nav_vault">السجل</string>
+
+    <string name="permission_camera_title">إذن الكاميرا مطلوب</string>
+    <string name="permission_camera_desc">يستخدم التطبيق الكاميرا فقط للمسح المحلي لرموز QR والباركود والمستندات وفحص الكاميرات المخفية. لا يتم إرسال أي صورة خارج جهازك.</string>
+    <string name="permission_camera_grant">منح إذن الكاميرا</string>
+    <string name="permission_camera_denied_hint">يمكنك أيضًا استيراد الصور من المعرض أو استخدام مستشعر المجال المغناطيسي وفاحص الشبكة.</string>
+    <string name="open_settings">فتح الإعدادات</string>
+
+    <string name="action_gallery">المعرض</string>
+    <string name="action_flash">الفلاش</string>
+    <string name="action_copy">نسخ</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_open_link">فتح الرابط</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_export_pdf">تصدير PDF</string>
+    <string name="action_rotate">تدوير</string>
+    <string name="action_capture">التقاط</string>
+    <string name="action_calibrate">معايرة الصفر</string>
+
+    <string name="cd_torch_toggle">تشغيل أو إيقاف الفلاش</string>
+    <string name="cd_pick_image">اختيار صورة من المعرض</string>
+    <string name="cd_capture_doc">التقاط صفحة مستند</string>
+    <string name="cd_switch_camera">تبديل الكاميرا</string>
+    <string name="cd_delete_item">حذف العنصر</string>
+    <string name="cd_favorite_toggle">إضافة أو إزالة من المفضلة</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_detector_banner">غلاف كاشف الكاميرات البصرية</string>
+    <string name="cd_empty_vault">لا توجد سجلات محفوظة</string>
+    <string name="cd_qr_preview">معاينة رمز QR</string>
+    <string name="cd_doc_page">صفحة المستند الممسوح</string>
+    <string name="cd_sound_toggle">تفعيل أو كتم صوت التنبيه</string>
+    <string name="cd_zoom">مستوى التكبير</string>
+</resources>
