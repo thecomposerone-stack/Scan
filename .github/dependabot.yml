@@ -1,25 +1,12 @@
 version: 2
 updates:
-  - package-ecosystem: "gradle"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-      day: "monday"
-    open-pull-requests-limit: 3
-    groups:
-      gradle-dependencies:
-        patterns:
-          - "*"
-    labels:
-      - "dependencies"
-      - "android"
-
+  # Disabled automatic Gradle dependency PRs because Android toolchain versions
+  # (AGP, Kotlin, KSP, Compose BOM, Room, Robolectric, Gradle) must stay aligned.
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "monday"
-    open-pull-requests-limit: 2
+      interval: "monthly"
+    open-pull-requests-limit: 1
     groups:
       github-actions:
         patterns:

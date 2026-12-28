@@ -11,7 +11,7 @@
   - نسخة موقّعة **Release APK** (`:app:assembleRelease`).
   - حزمة **Release AAB** لمتجر Google Play (`:app:bundleRelease`).
   - ملف التحقق `SHA256SUMS.txt` وإرفاقها تلقائيًا في **GitHub Release**.
-- `.github/dependabot.yml`: تحديث أسبوعي تلقائي لمكتبات Gradle وملفات GitHub Actions.
+- `.github/dependabot.yml`: تحديث شهري آمن لملفات GitHub Actions فقط (تم إيقاف تحديثات Gradle التلقائية لحماية توافق إصدارات AGP وKotlin وKSP وCompose).
 - `.github/pull_request_template.md`: قالب جاهز لمراجعة طلبات الدمج (Pull Requests).
 
 ## الأسرار المطلوبة لبناء نسخة الإصدار (Release)
