@@ -97,7 +97,7 @@ jobs:
           ls -lh release-artifacts/
 
       - name: Upload Release Artifacts
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: safescanner-release-${{ github.ref_name }}
           path: release-artifacts/*
